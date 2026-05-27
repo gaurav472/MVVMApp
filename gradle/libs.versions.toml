@@ -1,0 +1,80 @@
+[versions]
+
+agp = "9.2.1"
+
+ksp = "2.3.4"
+
+activity="1.13.0"
+
+swipeRefresh = "1.2.0"
+
+hilt = "2.59.2"
+
+coreKtx = "1.18.0"
+appcompat = "1.7.1"
+material = "1.14.0"
+
+lifecycle = "2.10.0"
+
+coroutines = "1.11.0"
+
+retrofit = "3.0.0"
+
+room = "2.8.4"
+
+recyclerview = "1.4.0"
+
+[libraries]
+
+androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
+
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+
+material = { module = "com.google.android.material:material", version.ref = "material" }
+
+# Lifecycle
+
+androidx-lifecycle-viewmodel = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycle" }
+
+androidx-lifecycle-runtime = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "lifecycle" }
+
+
+androidx-activity = { module = "androidx.activity:activity-ktx", version = "activity" }
+
+# Coroutines
+
+kotlinx-coroutines = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+
+# Retrofit
+
+retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+
+retrofit-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "retrofit" }
+
+# Room
+
+androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+
+androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+
+androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+
+# Hilt
+
+hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
+
+hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref = "hilt" }
+
+# RecyclerView
+
+androidx-recyclerview = { module = "androidx.recyclerview:recyclerview", version.ref = "recyclerview" }
+
+androidx-swiperefresh = { module = "androidx.swiperefreshlayout:swiperefreshlayout", version.ref = "swipeRefresh" }
+
+[plugins]
+
+android-application = { id = "com.android.application", version.ref = "agp" }
+
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
